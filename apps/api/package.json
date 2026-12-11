@@ -1,0 +1,16 @@
+{
+  "name": "@kit/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/app.ts" },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@kit/core": "*", "@kit/db": "*", "@kit/auth": "*", "@kit/whatsapp": "*", "@kit/ai": "*",
+    "@kit/payments": "*", "@kit/email": "*", "@kit/ops": "*",
+    "hono": "5.0.1", "@hono/node-server": "2.1.11"
+  }
+}

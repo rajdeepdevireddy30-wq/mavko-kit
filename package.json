@@ -1,0 +1,31 @@
+{
+  "name": "mavko-kit",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MAVKO starter kit: web + API + worker with login, WhatsApp, Claude, inbox, payments, email, alerts and India privacy rules.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @kit/api & npm run dev -w @kit/web",
+    "dev:api": "npm run dev -w @kit/api",
+    "dev:web": "npm run dev -w @kit/web",
+    "worker": "npm run start -w @kit/worker",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "test": "tsx --test \"packages/*/test/*.test.ts\" \"apps/api/test/*.test.ts\" \"apps/worker/test/*.test.ts\"",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json",
+    "build:web": "npm run build -w @kit/web",
+    "new-product": "node scripts/new-product.mjs",
+    "backup": "tsx scripts/backup.ts"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "tsx": "4.23.15",
+    "@types/node": "24.19.5"
+  }
+}

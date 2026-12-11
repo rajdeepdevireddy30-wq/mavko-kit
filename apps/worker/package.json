@@ -1,0 +1,11 @@
+{
+  "name": "@kit/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/worker.ts" },
+  "scripts": { "start": "tsx src/main.ts" },
+  "dependencies": {
+    "@kit/core": "*", "@kit/db": "*", "@kit/whatsapp": "*", "@kit/ai": "*", "@kit/payments": "*", "@kit/ops": "*"
+  }
+}
